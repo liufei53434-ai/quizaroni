@@ -561,7 +561,7 @@
         "hapticFeedbackDescription": "Vibration beim Umdrehen, Bewerten und Abschließen einer Sitzung. Nur für mobile Android-/Chromium-Browser – nicht unter iOS Safari unterstützt.",
         "json": "JSON",
         "jsonSettingsTitle": "Einstellungen-JSON",
-        "jsonSettingsDescription": "Bearbeite deine Einstellungen direkt als JSON. Änderungen werden vor dem Speichern überprüft. Drücke Ctrl+S zum Speichern.",
+        "jsonSettingsDescription": "Bearbeite deine Einstellungen direkt als JSON. Änderungen werden vor dem Speichern überprüft. Drücke Ctrl+S zum Speichern. Tab rückt den Text ein. Mit Umschalt+Tab wechselst du zum vorherigen Feld, mit Escape und dann Tab zum nächsten.",
         "jsonSettingsSaved": "Einstellungen erfolgreich gespeichert",
         "jsonSettingsSaveFailed": "Einstellungen konnten nicht gespeichert werden",
         "jsonSettingsExcludedNote": "Avatar, benannte Farben und Benachrichtigungseinstellungen werden in eigenen Dialogen verwaltet und sind in diesem Editor nicht enthalten.",

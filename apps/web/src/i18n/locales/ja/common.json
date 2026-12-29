@@ -552,7 +552,7 @@
         "hapticFeedbackDescription": "カードをめくる時、評価時、セッション完了時に振動します。Android/Chromiumモバイルブラウザのみ対応（iOS Safariは非対応）。",
         "json": "JSON",
         "jsonSettingsTitle": "設定JSON",
-        "jsonSettingsDescription": "設定をJSONで直接編集します。変更は保存前に検証されます。Ctrl+Sで保存できます。",
+        "jsonSettingsDescription": "設定をJSONで直接編集します。変更は保存前に検証されます。Ctrl+Sで保存できます。Tabでインデントします。エディターから前の項目に移るにはShift+Tab、次の項目に移るにはEscapeを押してからTabを押します。",
         "jsonSettingsSaved": "設定を保存しました",
         "jsonSettingsSaveFailed": "設定の保存に失敗しました",
         "jsonSettingsExcludedNote": "アバター、カラーネーム、通知設定は専用のダイアログで管理されるため、このエディターには含まれません。",

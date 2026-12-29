@@ -562,7 +562,7 @@
         "hapticFeedbackDescription": "Vibrar ao virar cartão, avaliar e concluir sessão. Apenas navegadores móveis Android/Chromium — não suportado no iOS Safari.",
         "json": "JSON",
         "jsonSettingsTitle": "Configurações em JSON",
-        "jsonSettingsDescription": "Edite suas preferências diretamente em JSON. As alterações são validadas antes de salvar. Pressione Ctrl+S para salvar.",
+        "jsonSettingsDescription": "Edite suas preferências diretamente em JSON. As alterações são validadas antes de salvar. Pressione Ctrl+S para salvar. Tab insere um recuo. Para sair do editor, pressione Shift+Tab para voltar ou Escape e depois Tab para avançar.",
         "jsonSettingsSaved": "Configurações salvas com sucesso",
         "jsonSettingsSaveFailed": "Falha ao salvar as configurações",
         "jsonSettingsExcludedNote": "Avatar, cores nomeadas e preferências de notificação são gerenciados em suas próprias janelas e não aparecem neste editor.",

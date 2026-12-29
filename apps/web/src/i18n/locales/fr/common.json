@@ -562,7 +562,7 @@
         "hapticFeedbackDescription": "Vibrer au retournement des cartes, à l'évaluation et en fin de session. Navigateurs mobiles Android/Chromium uniquement — non pris en charge sur iOS Safari.",
         "json": "JSON",
         "jsonSettingsTitle": "Paramètres JSON",
-        "jsonSettingsDescription": "Modifiez vos préférences directement en JSON. Les modifications sont validées avant l'enregistrement. Appuyez sur Ctrl+S pour enregistrer.",
+        "jsonSettingsDescription": "Modifiez vos préférences directement en JSON. Les modifications sont validées avant l'enregistrement. Appuyez sur Ctrl+S pour enregistrer. Tab ajoute un retrait. Pour quitter l’éditeur, appuyez sur Maj+Tab pour reculer ou sur Échap puis Tab pour avancer.",
         "jsonSettingsSaved": "Paramètres enregistrés avec succès",
         "jsonSettingsSaveFailed": "Échec de l'enregistrement des paramètres",
         "jsonSettingsExcludedNote": "L'avatar, les couleurs nommées et les préférences de notification sont gérés via leurs propres fenêtres et sont exclus de cet éditeur.",

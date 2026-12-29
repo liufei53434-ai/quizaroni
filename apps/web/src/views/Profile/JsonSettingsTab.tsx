@@ -1,4 +1,11 @@
-import { useState, useEffect, useMemo, useCallback, useRef } from 'react';
+import {
+    useState,
+    useEffect,
+    useMemo,
+    useCallback,
+    useRef,
+    useId,
+} from 'react';
 import {
     Alert,
     Box,
@@ -165,6 +172,9 @@ const JsonSettingsTab = ({ userData }: Props) => {
     const { t } = useTranslation();
     const { mutateAsync: updateUserMetadata } = useUpdateUserMetadata();
     const fileInputRef = useRef<HTMLInputElement>(null);
+    const releaseTab = useRef(false);
+    const hintId = useId();
+    const errorsId = useId();
 
     const originalJson = useMemo(
         () => formatMetadataForEditor(userData.metadata),
@@ -261,6 +271,10 @@ const JsonSettingsTab = ({ userData }: Props) => {
 
     const handleKeyDown = useCallback(
         (e: React.KeyboardEvent<HTMLTextAreaElement>) => {
+            // Escape lets the next Tab move focus instead of indenting.
+            const leaveEditor = releaseTab.current;
+            releaseTab.current = e.key === 'Escape';
+
             // Ctrl/Cmd+S to save
             if ((e.ctrlKey || e.metaKey) && e.key === 's') {
                 e.preventDefault();
@@ -269,8 +283,14 @@ const JsonSettingsTab = ({ userData }: Props) => {
                 }
             }
 
-            // Tab key inserts spaces instead of changing focus
-            if (e.key === 'Tab') {
+            if (
+                e.key === 'Tab' &&
+                !leaveEditor &&
+                !e.shiftKey &&
+                !e.ctrlKey &&
+                !e.altKey &&
+                !e.metaKey
+            ) {
                 e.preventDefault();
                 const target = e.target as HTMLTextAreaElement;
                 const start = target.selectionStart;
@@ -280,6 +300,7 @@ const JsonSettingsTab = ({ userData }: Props) => {
                     '    ' +
                     editorValue.substring(end);
                 setEditorValue(newValue);
+                setErrors(validateJson(newValue).errors);
                 // Restore cursor position after React re-render
                 requestAnimationFrame(() => {
                     target.selectionStart = target.selectionEnd = start + 4;
@@ -355,12 +376,12 @@ const JsonSettingsTab = ({ userData }: Props) => {
                     </ButtonRow>
                 </EditorHeader>
 
-                <Typography variant="body2" color="text.secondary">
+                <Typography id={hintId} variant="body2" color="text.secondary">
                     {t('profile.jsonSettingsDescription')}
                 </Typography>
 
                 {errors.length > 0 && (
-                    <ErrorList>
+                    <ErrorList id={errorsId}>
                         {errors.map((error, i) => (
                             <Typography
                                 key={i}
@@ -376,9 +397,17 @@ const JsonSettingsTab = ({ userData }: Props) => {
                 )}
 
                 <StyledTextarea
+                    aria-label={t('profile.jsonSettingsTitle')}
+                    aria-describedby={
+                        errors.length > 0 ? `${hintId} ${errorsId}` : hintId
+                    }
+                    aria-invalid={errors.length > 0}
                     value={editorValue}
                     onChange={handleChange}
                     onKeyDown={handleKeyDown}
+                    onBlur={() => {
+                        releaseTab.current = false;
+                    }}
                     hasError={errors.length > 0}
                     spellCheck={false}
                     autoComplete="off"

@@ -77,3 +77,5 @@ Select your picture at the top of **Profile** to pick one of the **Preset Avatar
 ## Settings as JSON
 
 The **JSON** tab shows your settings as text you can edit, download or import.
+
+In the editor, press **Tab** to indent. To leave the editor, press **Shift+Tab** to move back or **Escape** followed by **Tab** to move forward.

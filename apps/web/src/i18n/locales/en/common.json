@@ -601,7 +601,7 @@
         "hapticFeedbackDescription": "Vibrate on card flip, grade, and session completion. Android/Chromium mobile browsers only — not supported on iOS Safari.",
         "json": "JSON",
         "jsonSettingsTitle": "Settings JSON",
-        "jsonSettingsDescription": "Edit your preferences directly as JSON. Changes are validated before saving. Press Ctrl+S to save.",
+        "jsonSettingsDescription": "Edit your preferences directly as JSON. Changes are validated before saving. Press Ctrl+S to save. Tab indents. To leave the editor, press Shift+Tab to move back or Escape then Tab to move forward.",
         "jsonSettingsSaved": "Settings saved successfully",
         "jsonSettingsSaveFailed": "Failed to save settings",
         "jsonSettingsExcludedNote": "Avatar, named colors, and notification preferences are managed through their own dialogs and are excluded from this editor.",
